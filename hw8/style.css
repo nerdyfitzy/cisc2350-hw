@@ -1,0 +1,7 @@
+section {
+    display: flex;
+    flex-direction: col;
+    gap: 4rem;
+    align-items: center;
+    flex-wrap: nowrap;
+}

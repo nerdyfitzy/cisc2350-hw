@@ -1,6 +1,31 @@
 .container {
-    display: flex;
-    flex-direction: column;
-    gap: 5rem;
-    align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  justify-content: center;
+  align-items: stretch;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.card {
+  flex: 1 1 12rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #d8d8d8;
+  border-radius: 10px;
+}
+
+.card a {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-decoration: none;
+  text-align: center;
+}
+
+.card a:hover {
+  text-decoration: underline;
 }

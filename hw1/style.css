@@ -1,101 +1,101 @@
 body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: serif;
-  background: #fff;
-  color: #000;
+    margin: 0;
+    min-height: 100vh;
+    font-family: serif;
+    background: #fff;
+    color: #000;
 }
 
 .page {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-  gap: 1rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    gap: 1rem;
 }
 
 .page-title {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: normal;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: normal;
 }
 
 .calculator {
-  width: 280px;
-  padding: 0.5rem;
-  border: 1px solid #000;
-  background: #fff;
+    width: 280px;
+    padding: 0.5rem;
+    border: 1px solid #000;
+    background: #fff;
 }
 
 .calculator__display {
-  margin-bottom: 0.5rem;
-  padding: 0.5rem;
-  min-height: 2.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  border: 1px solid #000;
-  background: #fff;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    min-height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border: 1px solid #000;
+    background: #fff;
 }
 
 .calculator__display-text {
-  font-size: 1.5rem;
-  font-variant-numeric: tabular-nums;
+    font-size: 1.5rem;
+    font-variant-numeric: tabular-nums;
 }
 
 .calculator__keys {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 6px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
 }
 
 .key {
-  margin: 0;
-  padding: 0.5rem;
-  border: 1px solid rgba(0, 0, 0, 0.12);
-  border-radius: 6px;
-  font-family: system-ui, sans-serif;
-  font-size: 1rem;
-  min-height: 2.5rem;
-  cursor: pointer;
-  transition: filter 0.1s ease;
+    margin: 0;
+    padding: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 6px;
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    min-height: 2.5rem;
+    cursor: pointer;
+    transition: filter 0.1s ease;
 }
 
 .key:hover {
-  filter: brightness(0.95);
+    filter: brightness(0.95);
 }
 
 .key:active {
-  filter: brightness(0.88);
+    filter: brightness(0.88);
 }
 
 .key--digit {
-  background: #e8e8e8;
-  color: #000;
+    background: #e8e8e8;
+    color: #000;
 }
 
 .key--utility {
-  background: #c4c4c4;
-  color: #000;
+    background: #c4c4c4;
+    color: #000;
 }
 
 .key--operator {
-  background: #ff9500;
-  color: #fff;
-  font-size: 1.1rem;
+    background: #ff9500;
+    color: #fff;
+    font-size: 1.1rem;
 }
 
 .key:focus-visible {
-  outline: 2px solid #0066cc;
-  outline-offset: 2px;
+    outline: 2px solid #0066cc;
+    outline-offset: 2px;
 }
 
 .key--wide {
-  grid-column: span 2;
+    grid-column: span 2;
 }
 
 .key--span3 {
-  grid-column: span 3;
+    grid-column: span 3;
 }

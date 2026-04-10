@@ -5,8 +5,3 @@ section {
     align-items: center;
     flex-wrap: nowrap;
 }
-
-article {
-    border-width: 1px;
-    border-color: grey;
-}

@@ -1,18 +1,21 @@
-const apikey = document.getElementById("apikey").value
+const apikey = document.getElementById("apikey")
 const form = document.getElementById("form")
-const searchTerm = document.getElementById("searchInput").value
+const searchTerm = document.getElementById("searchInput")
 const articleList = document.getElementById("articleList")
 
 let baseUrl = `https://api.nytimes.com/svc/search/v2/articlesearch.json?q=`
 
-form.on('submit', async () => {
+form.addEventListener("submit", async () => {
+    console.log("yo", apikey.value, searchTerm.value)
     articleList.innerHTML = ''
-    const res = await fetch(`${baseUrl}${searchTerm}&api-key=${apikey}`)
+    const res = await fetch(`${baseUrl}${searchTerm.value}&api-key=${apikey.value}`)
+    console.log(res)
 
     if (res.ok) {
-        const articles = res.body
+        const articles = await res.json()
+        console.log(articles)
         for (const a of articles.response.docs) {
-            articleList.appendChild(`
+            articleList.insertAdjacentHTML('beforeend', `
             <article>
                 <a href="${a.web_url}">
                    <h2>${a.headline.main}</h2> 

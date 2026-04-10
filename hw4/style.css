@@ -1,0 +1,75 @@
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.tree {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.level {
+  border: 1px solid #c9c4bc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.level summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.65rem 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.level summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-left: auto;
+  border-right: 2px solid #666;
+  border-bottom: 2px solid #666;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.level[open] > summary::after {
+  transform: rotate(-135deg);
+}
+
+.level-body {
+  padding: 0.5rem 0.65rem 0.75rem 0.85rem;
+  border-top: 1px solid #e5e1da;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.state > summary {
+  font-size: 1.05rem;
+}
+
+.city > summary {
+  font-weight: 550;
+}
+
+.county > summary {
+  font-weight: 550;
+}
+
+.villages {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.villages li {
+  padding: 0.35rem 0.5rem;
+  margin-bottom: 0.25rem;
+  border-radius: 6px;
+  border: 1px solid #e8e4dd;
+}

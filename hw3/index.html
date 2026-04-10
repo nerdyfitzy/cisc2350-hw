@@ -1,32 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <title>Kaylee HW3</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
 
-<head>
-    <title>HW3 - JS Calculator</title>
-    <script src="./calculator.js" />
-</head>
-<style>
-    form {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-    }
-</style>
+  <body>
+    <main class="page">
+      <h1 class="page-title">Calculator</h1>
+      <div class="calculator">
+        <div class="calculator__display" aria-hidden="true">
+          <span class="calculator__display-text">0</span>
+        </div>
+        <div class="calculator__keys">
+          <button type="button" class="key key--utility key--span3">AC</button>
+          <button type="button" class="key key--operator">÷</button>
 
-<body>
-    <h1>Calculator</h1>
-    <form action="#">
-        <input type="number" id="first" />
-        <input type="number" id="second" />
-    </form>
+          <button type="button" class="key key--digit">7</button>
+          <button type="button" class="key key--digit">8</button>
+          <button type="button" class="key key--digit">9</button>
+          <button type="button" class="key key--operator">×</button>
 
-    <button id="add">Add</button>
-    <button id="subtract">Subtract</button>
-    <button id="multiply">Multiply</button>
-    <button id="divide">Divide</button>
+          <button type="button" class="key key--digit">4</button>
+          <button type="button" class="key key--digit">5</button>
+          <button type="button" class="key key--digit">6</button>
+          <button type="button" class="key key--operator">−</button>
 
-    <h2>Answer:</h2>
-    <p id="answer"></p>
-</body>
+          <button type="button" class="key key--digit">1</button>
+          <button type="button" class="key key--digit">2</button>
+          <button type="button" class="key key--digit">3</button>
+          <button type="button" class="key key--operator">+</button>
 
+          <button type="button" class="key key--digit key--span3">0</button>
+          <button type="button" class="key key--operator">=</button>
+        </div>
+      </div>
+    </main>
+    <script src="./calculator.js"></script>
+  </body>
 </html>
